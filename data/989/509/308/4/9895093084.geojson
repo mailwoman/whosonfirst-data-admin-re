@@ -9,7 +9,20 @@
     "geom:bbox":"55.60788,-20.90616,55.60788,-20.90616",
     "geom:latitude":-20.90616,
     "geom:longitude":55.60788,
+    "gn:admin1_code":"RE",
+    "gn:admin2_code":"974",
+    "gn:asciiname":"Sainte-Suzanne",
+    "gn:country_code":"RE",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":935248,
+    "gn:latitude":-20.90616,
+    "gn:longitude":55.60788,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Sainte-Suzanne",
     "gn:population":24293,
+    "gn:timezone":"Indian/Reunion",
     "iso:country":"RE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125375213 (Arrondissement de Saint-Denis), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 935248: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/935248"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093084,
-    "wof:lastmodified":1795747197,
+    "wof:lastmodified":1795933086,
     "wof:name":"Sainte-Suzanne",
     "wof:parent_id":1125375213,
     "wof:placetype":"locality",

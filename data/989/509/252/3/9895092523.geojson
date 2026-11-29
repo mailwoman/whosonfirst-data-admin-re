@@ -9,6 +9,19 @@
     "geom:bbox":"55.59919,-20.9211,55.59919,-20.9211",
     "geom:latitude":-20.9211,
     "geom:longitude":55.59919,
+    "gn:admin1_code":"RE",
+    "gn:admin2_code":"974",
+    "gn:asciiname":"La Grande Ravine",
+    "gn:country_code":"RE",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13441430,
+    "gn:latitude":-20.9211,
+    "gn:longitude":55.59919,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"La Grande Ravine",
+    "gn:timezone":"Indian/Reunion",
     "iso:country":"RE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125375213 (Arrondissement de Saint-Denis), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13441430: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13441430"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895092523,
-    "wof:lastmodified":1795746170,
+    "wof:lastmodified":1795933086,
     "wof:name":"La Grande Ravine",
     "wof:parent_id":1125375213,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"55.29415,-20.93752,55.29415,-20.93752",
     "geom:latitude":-20.93752,
     "geom:longitude":55.29415,
+    "gn:admin1_code":"RE",
+    "gn:admin2_code":"974",
+    "gn:asciiname":"Le Port",
+    "gn:country_code":"RE",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":935616,
+    "gn:latitude":-20.93752,
+    "gn:longitude":55.29415,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Le Port",
     "gn:population":33336,
+    "gn:timezone":"Indian/Reunion",
     "iso:country":"RE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125375207 (Arrondissement de Saint-Paul), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 935616: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/935616"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093087,
-    "wof:lastmodified":1795747197,
+    "wof:lastmodified":1795933086,
     "wof:name":"Le Port",
     "wof:parent_id":1125375207,
     "wof:placetype":"locality",
