@@ -9,6 +9,19 @@
     "geom:bbox":"55.46967,-21.04227,55.46967,-21.04227",
     "geom:latitude":-21.04227,
     "geom:longitude":55.46967,
+    "gn:admin1_code":"RE",
+    "gn:admin2_code":"974",
+    "gn:asciiname":"Camp Pierrot",
+    "gn:country_code":"RE",
+    "gn:dem":1389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13441818,
+    "gn:latitude":-21.04227,
+    "gn:longitude":55.46967,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Camp Pierrot",
+    "gn:timezone":"Indian/Reunion",
     "iso:country":"RE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125326587 (Arrondissement de Saint-Beno\u00eet), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13441818: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13441818"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895092530,
-    "wof:lastmodified":1795746170,
+    "wof:lastmodified":1795933086,
     "wof:name":"Camp Pierrot",
     "wof:parent_id":1125326587,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"55.47623,-21.1702,55.47623,-21.1702",
     "geom:latitude":-21.1702,
     "geom:longitude":55.47623,
+    "gn:admin1_code":"RE",
+    "gn:admin2_code":"974",
+    "gn:asciiname":"Le Palmiste Rouge",
+    "gn:country_code":"RE",
+    "gn:dem":1026,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13441442,
+    "gn:latitude":-21.1702,
+    "gn:longitude":55.47623,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Le Palmiste Rouge",
+    "gn:timezone":"Indian/Reunion",
     "iso:country":"RE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125375205 (Arrondissement de Saint-Pierre), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13441442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13441442"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895092528,
-    "wof:lastmodified":1795746170,
+    "wof:lastmodified":1795933086,
     "wof:name":"Le Palmiste Rouge",
     "wof:parent_id":1125375205,
     "wof:placetype":"locality",
